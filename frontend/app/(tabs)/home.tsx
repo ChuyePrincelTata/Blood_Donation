@@ -1,12 +1,12 @@
 import { View, Text } from 'react-native'
 import React from 'react'
 
-const map = () => {
+const home = () => {
   return (
     <View>
-      <Text>map</Text>
+      <Text>home</Text>
     </View>
   )
 }
 
-export default map
+export default home

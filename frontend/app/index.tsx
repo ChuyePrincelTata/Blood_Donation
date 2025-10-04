@@ -1,10 +1,10 @@
 import React from 'react';
+import { SafeAreaView } from 'react-native-safe-area-context';
 import {
   View,
   Text,
   TouchableOpacity,
   Dimensions,
-  SafeAreaView,
   StyleSheet,
 } from 'react-native';
 import { useRouter } from 'expo-router';
